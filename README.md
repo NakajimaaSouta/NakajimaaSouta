@@ -14,7 +14,7 @@
 ### 🚀 What I'm building
 
 - 🤖 **Celia** — an AI companion web app with a real-time 3D character (Babylon.js + PMX, hair & cloth physics).
-- 🎨 **PhotoCraft** — a Photoshop-style image editor with a built-in local AI panel powered by ComfyUI.
+- 💬 **Noesys** — an open-source AI assistant, your own Claude / ChatGPT alternative.
 - ⚡ **EasyUnsloth** — a dead-simple setup for fine-tuning LLMs, faster and more memory-efficient.
 - 🧠 Always poking at agents, local AI tooling, and 3D on the web.
 
