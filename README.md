@@ -27,13 +27,6 @@
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![Blender](https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&logo=blender&logoColor=white)
 
-### 📊 GitHub stats
-
-<p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=NakajimaaSouta&show_icons=true&theme=tokyonight&hide_border=true" alt="stats" />
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NakajimaaSouta&layout=compact&theme=tokyonight&hide_border=true" alt="top langs" />
-</p>
-
 ### 🌱 Right now
 
 - 🇩🇪 Learning German, heading to Germany for an Ausbildung.
